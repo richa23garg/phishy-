@@ -1,0 +1,11 @@
+pandas
+numpy
+scikit-learn
+joblib
+streamlit
+# only needed to re-run the notebook:
+matplotlib
+seaborn
+scipy
+wordcloud
+tensorflow
