@@ -1,11 +1,5 @@
-pandas
-numpy
-scikit-learn
-joblib
 streamlit
-# only needed to re-run the notebook:
-matplotlib
-seaborn
-scipy
-wordcloud
-tensorflow
+scikit-learn==1.9.1
+joblib
+numpy
+pandas

@@ -101,6 +101,8 @@ cd phishy-
 pip install -r requirements.txt
 streamlit run app.py
 ```
+`requirements.txt` holds only what the app needs. The notebook also uses matplotlib, seaborn, scipy, wordcloud and tensorflow (all preinstalled on Google Colab).
+
 To retrain, open `Phishy_Capstone.ipynb` in Google Colab and click **Runtime → Run all**. The notebook downloads the dataset itself.
 
 ## 8. Project Structure
