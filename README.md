@@ -5,6 +5,8 @@
 
 > Paste an email → get a 🔴 / 🟡 / 🟢 risk verdict and the warning signs behind it.
 
+### 🚀 [Try the live app → phishy-detector.streamlit.app](https://phishy-detector.streamlit.app/)
+
 ![App screenshot](images/app_screenshot.png)
 
 ---
@@ -95,6 +97,9 @@ Phishing signals: *account, dear, click, bank, money, kindly, payment, funds, ur
 - Lists the **warning signs** found: links, raw-IP links, URL shorteners, urgency language, requests for passwords or OTPs, money or prize mentions, generic greetings.
 
 ## 7. How to Run
+**Live demo:** https://phishy-detector.streamlit.app/ (deployed on Streamlit Community Cloud)
+
+**Run locally:**
 ```bash
 git clone https://github.com/richa23garg/phishy-.git
 cd phishy-
